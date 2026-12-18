@@ -5,8 +5,8 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^mezz.jei:*"
+      "matchPackageNames": [
+        "/^mezz\\.jei:/"
       ],
       "schedule": [
         "on Wednesday"

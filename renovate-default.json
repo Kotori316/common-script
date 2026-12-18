@@ -17,11 +17,11 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "curse.maven",
-        "org.typelevel",
-        "org.scala-lang",
-        "com.mojang:minecraft"
+      "matchPackageNames": [
+        "/curse\\.maven/",
+        "/org\\.typelevel/",
+        "/org\\.scala-lang/",
+        "/com\\.mojang:minecraft/"
       ],
       "enabled": false
     }

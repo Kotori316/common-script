@@ -5,12 +5,12 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "teamreborn",
-        "RebornCore",
-        "TechReborn",
-        "com.refinedmods:refinedstorage",
-        "com.kotori316:scalable*"
+      "matchPackageNames": [
+        "/teamreborn/",
+        "/RebornCore/",
+        "/TechReborn/",
+        "/com\\.refinedmods:refinedstorage/",
+        "/com\\.kotori316:scalable/"
       ],
       "enabled": false
     },
@@ -18,8 +18,8 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^appeng:appliedenergistics2*"
+      "matchPackageNames": [
+        "/^appeng:appliedenergistics2/"
       ],
       "registryUrls": [
         "https://modmaven.dev"
@@ -30,9 +30,9 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^com.kotori316:test-utility",
-        "^com.kotori316:debug-utility"
+      "matchPackageNames": [
+        "/^com\\.kotori316:test-utility/",
+        "/^com\\.kotori316:debug-utility/"
       ],
       "registryUrls": [
         "https://maven.kotori316.com"
@@ -48,8 +48,8 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^com.kotori316:VersionCheckerMod"
+      "matchPackageNames": [
+        "/^com\\.kotori316:VersionCheckerMod/"
       ],
       "registryUrls": [
         "https://maven.kotori316.com"

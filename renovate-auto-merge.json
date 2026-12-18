@@ -32,13 +32,13 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^net.minecraftforge:forge*",
-        "^net.fabricmc.fabric-api*",
-        "^net.fabricmc:fabric-loader*",
-        "^net.neoforged:neoforge*",
-        "^net.neoforged:testframework*",
-        "^com.kotori316:"
+      "matchPackageNames": [
+        "/^net\\.minecraftforge:forge/",
+        "/^net\\.fabricmc\\.fabric-api/",
+        "/^net\\.fabricmc:fabric-loader/",
+        "/^net\\.neoforged:neoforge/",
+        "/^net\\.neoforged:testframework/",
+        "/^com\\.kotori316:/"
       ],
       "automerge": true
     },
@@ -46,11 +46,11 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "org.junit:junit-bom",
-        "org.junit.platform:junit-platform-launcher",
-        "org.junit.jupiter",
-        "org.mockito"
+      "matchPackageNames": [
+        "/org\\.junit:junit-bom/",
+        "/org\\.junit\\.platform:junit-platform-launcher/",
+        "/org\\.junit\\.jupiter/",
+        "/org\\.mockito/"
       ],
       "automerge": true
     },

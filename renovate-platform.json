@@ -6,7 +6,7 @@
         "gradle"
       ],
       "matchPackageNames": [
-        "^net.fabricmc*"
+        "/^net\\.fabricmc/"
       ],
       "registryUrls": [
         "https://maven.fabricmc.net"
@@ -17,8 +17,8 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^net.minecraftforge*"
+      "matchPackageNames": [
+        "/^net\\.minecraftforge/"
       ],
       "registryUrls": [
         "https://maven.minecraftforge.net"
@@ -30,7 +30,7 @@
         "gradle"
       ],
       "matchPackageNames": [
-        "^net.minecraftforge:forge*"
+        "/^net\\.minecraftforge:forge/"
       ],
       "versioning": "regex:(?<compatibility>.*-)?(?<major>\\d+)(\\.(?<minor>\\d+))?(\\.(?<patch>\\d+))"
     },
@@ -39,7 +39,7 @@
         "gradle"
       ],
       "matchPackageNames": [
-        "^net.fabricmc.fabric-api*"
+        "/^net\\.fabricmc\\.fabric-api/"
       ],
       "registryUrls": [
         "https://maven.fabricmc.net"
@@ -51,7 +51,7 @@
         "gradle"
       ],
       "matchPackageNames": [
-        "^net.neoforged*"
+        "/^net\\.neoforged/"
       ],
       "registryUrls": [
         "https://maven.neoforged.net/releases"
@@ -62,8 +62,8 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^net.neoforged:neoforge*"
+      "matchPackageNames": [
+        "/^net\\.neoforged:neoforge/"
       ],
       "ignoreUnstable": false,
       "registryUrls": [
@@ -75,9 +75,9 @@
       "matchManagers": [
         "gradle"
       ],
-      "matchPackagePatterns": [
-        "^dev.architectury.loom*",
-        "architectury-plugin"
+      "matchPackageNames": [
+        "/^dev\\.architectury\\.loom/",
+        "/architectury-plugin/"
       ],
       "registryUrls": [
         "https://maven.architectury.dev"
